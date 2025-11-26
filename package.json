@@ -1,0 +1,19 @@
+{
+  "name": "ranking_bot",
+  "version": "0.1.0",
+  "description": "Discord bot to track Bithumb rank contest volumes for a configured nickname across leagues 1051-1075.",
+  "type": "module",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "register": "node scripts/registerCommands.js",
+    "fetch": "node scripts/fetchNow.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.2",
+    "dotenv": "^16.4.5"
+  }
+}
